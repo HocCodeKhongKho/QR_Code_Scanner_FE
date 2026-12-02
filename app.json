@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "QR Code Scanner",
+    "slug": "qr-code-scanner-ui",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      ["expo-camera", { "cameraPermission": "Allow QR Code Scanner to use the camera to scan QR codes and barcodes." }],
+      ["expo-image-picker", { "photosPermission": "Allow QR Code Scanner to read photos so you can scan codes from images." }],
+      ["expo-media-library", { "photosPermission": "Allow QR Code Scanner to access your photos.", "savePhotosPermission": "Allow QR Code Scanner to save code images to your photos." }],
+      ["expo-contacts", { "contactsPermission": "Allow QR Code Scanner to access your contacts." }],
+      ["expo-calendar", { "calendarPermission": "Allow QR Code Scanner to access your calendar." }]
+    ],
+    "android": {
+      "permissions": ["CAMERA"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
